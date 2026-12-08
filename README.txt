@@ -1,5 +1,5 @@
-Sistem Informasi Sarana Ibadah dan Akses Gedung Sate–Gasibu_230210240046_Razzani Zerliana
-=========================================================================================
+SIBADU (Sistem Informasi Sarana Ibadah dan Akses Gedung Sate–Gasibu, Kota Bandung)
+==================================================================================
 
 Created with QGIS2WebMap by NIKA.
 
